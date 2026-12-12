@@ -1,0 +1,69 @@
+appid,oyun,grup,tur,ilk,zirve_ay,zirve,ay_sonra,dahil
+292030,The Witcher 3: Wild Hunt,Hikaye,Tam,2015-05,2015-05,51917,138,True
+377160,Fallout 4,Hikaye,Tam,2015-11,2015-11,226298,132,True
+379720,DOOM (2016),Hikaye,Tam,2016-05,2016-05,13036,126,True
+418370,Resident Evil 7,Hikaye,Tam,2017-01,2017-01,11574,118,True
+750920,Shadow of the Tomb Raider,Hikaye,Tam,2018-09,2018-09,12413,98,True
+883710,Resident Evil 2,Hikaye,Tam,2019-01,2019-01,40206,94,True
+814380,Sekiro: Shadows Die Twice,Hikaye,Tam,2019-03,2019-03,68632,92,True
+1172380,Star Wars Jedi: Fallen Order,Hikaye,Tam,2019-11,2019-11,13354,84,True
+952060,Resident Evil 3,Hikaye,Tam,2020-04,2020-04,5771,79,False
+1190460,Death Stranding,Hikaye,Tam,2020-07,2020-07,15819,76,True
+1091500,Cyberpunk 2077,Hikaye,Tam,2020-12,2020-12,332396,71,True
+1196590,Resident Evil Village,Hikaye,Tam,2021-05,2021-05,30495,66,True
+1693980,Dead Space (2023),Hikaye,Tam,2023-02,2023-02,5741,45,False
+990080,Hogwarts Legacy,Hikaye,Tam,2023-02,2023-02,270553,45,True
+668580,Atomic Heart,Hikaye,Tam,2023-02,2023-02,18457,45,True
+2050650,Resident Evil 4 (2023),Hikaye,Tam,2023-04,2023-04,34991,43,True
+1774580,Star Wars Jedi: Survivor,Hikaye,Tam,2023-05,2023-05,15628,42,True
+1627720,Lies of P,Hikaye,Tam,2023-09,2023-09,11857,38,True
+1716740,Starfield,Hikaye,Tam,2023-09,2023-09,145883,38,True
+2358720,Black Myth: Wukong,Hikaye,Tam,2024-08,2024-08,970443,27,True
+1593500,God of War,Hikaye,GecPort,2022-01,2022-01,34119,58,False
+1817070,Marvel's Spider-Man Remastered,Hikaye,GecPort,2022-08,2022-08,26123,51,False
+1151640,Horizon Zero Dawn,Hikaye,GecPort,2020-08,2020-08,16042,75,False
+1259420,Days Gone,Hikaye,GecPort,2021-05,2021-05,15115,66,False
+1222140,Detroit: Become Human,Hikaye,GecPort,2020-06,2020-06,3639,77,False
+1462040,Final Fantasy VII Remake Intergrade,Hikaye,GecPort,2022-06,2022-06,8027,53,False
+2215430,Ghost of Tsushima,Hikaye,GecPort,2024-05,2024-05,38454,30,False
+1182900,A Plague Tale: Requiem,Hikaye,Tam,2022-10,2022-10,2142,49,False
+1817230,Hi-Fi Rush,Hikaye,Tam,2023-02,2023-02,2399,45,False
+252950,Rocket League,Cok,Tam,2015-07,2015-12,20397,131,True
+359550,Rainbow Six Siege,Cok,Tam,2015-12,2016-01,10244,130,True
+381210,Dead by Daylight,Cok,Tam,2016-06,2016-08,15833,123,True
+552500,Warhammer: Vermintide 2,Cok,Tam,2018-03,2018-03,30623,104,True
+945360,Among Us,Cok,Tam,2018-11,2019-04,7,91,False
+1097150,Fall Guys,Cok,Tam,2020-08,2020-08,124479,75,True
+1203220,Naraka: Bladepoint,Cok,Tam,2021-08,2021-09,64272,62,True
+1063730,New World,Cok,Tam,2021-10,2021-10,410171,61,True
+924970,Back 4 Blood,Cok,Tam,2021-10,2021-10,29702,61,True
+1240440,Halo Infinite,Cok,Tam,2021-11,2021-11,102732,60,True
+1517290,Battlefield 2042,Cok,Tam,2021-11,2021-11,51299,60,True
+1272080,Payday 3,Cok,Tam,2023-09,2023-09,28622,38,True
+2344520,Diablo IV,Cok,Tam,2023-10,2023-12,9359,35,False
+2073850,The Finals,Cok,Tam,2023-12,2023-12,120211,35,True
+553850,Helldivers 2,Cok,Tam,2024-02,2024-02,274304,33,True
+2074920,The First Descendant,Cok,Tam,2024-07,2024-07,127154,28,True
+2139460,Once Human,Cok,Tam,2024-07,2024-07,147805,28,True
+2429640,Throne and Liberty,Cok,Tam,2024-10,2024-10,155026,25,True
+578080,PUBG,Cok,ErkenErisim,2017-03,2017-08,389527,111,False
+739630,Phasmophobia,Cok,ErkenErisim,2020-10,2020-10,44993,73,False
+892970,Valheim,Cok,ErkenErisim,2021-02,2021-02,210302,69,False
+1966720,Lethal Company,Cok,ErkenErisim,2023-10,2023-12,107897,35,False
+1623730,Palworld,Cok,ErkenErisim,2024-01,2024-01,1146060,34,False
+1046930,Dota Underlords,Cok,ErkenErisim,2019-06,2019-06,76388,89,False
+1172470,Apex Legends,Cok,GecPort,2020-11,2021-03,126121,68,False
+1085660,Destiny 2,Cok,GecPort,2019-10,2019-10,165308,85,False
+1172620,Sea of Thieves,Cok,GecPort,2020-06,2020-06,29454,77,False
+2357570,Overwatch 2,Cok,GecPort,2023-08,2023-08,28327,39,False
+1599340,Lost Ark,Cok,GecPort,2022-02,2022-02,699094,57,False
+2767030,Marvel Rivals,Cok,Tam,2024-12,2025-01,306066,22,False
+1818750,MultiVersus,Cok,Kapandi,2022-07,2022-07,66920,52,False
+760160,Vampire: The Masquerade - Bloodhunt,Cok,ErkenErisim,2021-09,2021-09,9486,61,False
+677620,Splitgate,Cok,ErkenErisim,2019-05,2019-05,4673,90,False
+1677740,Stumble Guys,Cok,GecPort,2021-10,2022-03,3783,56,False
+1283700,SUPERVIVE,Cok,ErkenErisim,2024-11,2024-11,25579,24,False
+1568590,Goose Goose Duck,Cok,Tam,2021-05,2021-10,994,61,False
+1782210,Crab Game,Cok,Tam,2021-11,2021-11,26059,60,True
+1282270,Strinova,Cok,Tam,2024-11,2024-11,21727,24,True
+2507950,Delta Force,Cok,Tam,2024-12,2025-05,74249,18,False
