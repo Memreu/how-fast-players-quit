@@ -71,4 +71,4 @@ python kod/tasarimlar.py      # 3 alternatif tasarım → poster/alternatif/
 
 ## Yapay zekâ beyanı
 
-Claude (Anthropic), veri çekme ve analiz kodunun yazımında ve poster tasarımında destek amaçlı kullanıldı. İstem: ekibin araştırma soruları ve analiz planı + “posteri hazırla”.
+Claude (Anthropic) poster tasarımında destek amaçlı kullanıldı.
